@@ -1,0 +1,16 @@
+name: nerf_mapping
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - numpy
+  - open3d
+  - pip:
+    - nerfstudio
+    - torch
+    - torchvision
+    - torchaudio
+    - pyyaml

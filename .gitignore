@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data and Results
+colmap_output/
+dataset/
+nerf_data/
+results/
+*.mp4
+*.MOV
+*.png
+*.jpg
+*.jpeg
+*.ply
+
+# System files
+.DS_Store
+Thumbs.db
